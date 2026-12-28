@@ -1,0 +1,34 @@
+# femis — presentation / discovery metadata for OpenAI Codex-style hosts.
+# OPTIONAL. Mirrors the SKILL.md frontmatter so Codex can surface and route to this skill.
+# The authoritative skill definition is SKILL.md (Claude Agent Skill format).
+name: femis
+version: "1.6.0"
+license: Apache-2.0
+entrypoint: SKILL.md
+summary: >-
+  Practical finite element analysis (FEA / FEM) and CAE playbook for engineers and AI coding
+  agents — structural, thermal, CFD, electromagnetics, vibro-acoustics/NVH, multibody, and
+  coupled multiphysics across Ansys, Abaqus, Nastran, LS-DYNA, COMSOL, OpenFOAM, Simcenter,
+  CalculiX, Elmer, and Thermal Desktop. Guides part/material and BC alignment, defeaturing,
+  visual checkpoints, GCI mesh convergence, and five verification checks (DIAGNOSTIC / QUALIFIED)
+  with small tested Python calculators — while your existing CLI, API, or MCP runs the solver
+  and the engineer makes physical and release decisions.
+keywords:
+  - FEA
+  - FEM
+  - CAE
+  - playbook
+  - mesh convergence
+  - GCI
+  - simulation verification
+  - V&V
+  - visual checkpoints
+  - headless
+use_when: >-
+  Running, scripting, or reviewing FEM/CAE analyses; checking STEP part materials, boundary
+  conditions, defeaturing, mesh convergence / GCI, units, balances, visual contours, or
+  parsing .rst/.rth/.op2/.f06 outputs.
+pair_with: >-
+  Your existing solver CLI, API, or MCP server (ansys/pymapdl-mcp, ansys/pymechanical-mcp,
+  ansys/pyfluent-mcp, FreeCAD MCP, PyAnsys, Abaqus, OpenFOAM, CalculiX, Elmer, Nastran,
+  COMSOL). FEMis provides the engineering playbook and calculators; your driver runs the solver.

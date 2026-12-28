@@ -1,0 +1,18 @@
+{
+  "name": "femis",
+  "icon": "./assets/brand/femis-mark-512.png",
+  "description": "Practical CAE playbook, solver field notes, and tested Python calculators for engineers and AI coding agents: part/material & BC alignment, defeaturing, visual checkpoints, GCI mesh convergence, and V&V across Ansys, Simcenter, Abaqus, Nastran, LS-DYNA, COMSOL, OpenFOAM, CalculiX, Elmer, and Thermal Desktop.",
+  "version": "1.6.0",
+  "author": {
+    "name": "The femis Authors"
+  },
+  "homepage": "https://github.com/test1card/femis-skill",
+  "repository": "https://github.com/test1card/femis-skill",
+  "license": "Apache-2.0",
+  "keywords": [
+    "FEM", "FEA", "CAE", "Ansys", "Simcenter", "Nastran", "MAPDL",
+    "thermal", "CFD", "electromagnetics", "structural", "fatigue", "fracture",
+    "buckling", "multiphysics", "mesh-independence", "GCI", "optimization",
+    "calibration", "V&V", "UQ", "headless"
+  ]
+}

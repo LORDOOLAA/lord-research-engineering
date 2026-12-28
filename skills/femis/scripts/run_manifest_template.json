@@ -1,0 +1,42 @@
+{
+  "_comment": "Minimal run trace for one solve (NAFEMS R0033 core). Copy, fill, write next to results. Optional sha256 fields are for automated batch/MCP runners.",
+  "timestamp": "2026-01-01T00:00:00Z",
+  "status": "DIAGNOSTIC",
+  "_status_enum": ["DIAGNOSTIC", "QUALIFIED"],
+  "solver": "Ansys MAPDL",
+  "solver_version": "2026R1 (v261)",
+  "command_line": "ansys261 -b -dis -np 8 -i model.dat -o solve.out",
+  "geometry_path": "model.step",
+  "geometry_sha256": null,
+  "cad_mass_or_volume": null,
+  "mesh_mass_or_volume": null,
+  "deck_path": "model.dat",
+  "deck_sha256": null,
+  "result_path": "model.rth",
+  "result_sha256": null,
+  "units": "SI-m",
+  "_units_enum": ["SI-m", "mm-t-s", "mm-kg-ms"],
+  "revision": null,
+  "mode": "case_01_nominal",
+  "case_id": "case_01_nominal",
+  "purpose": "absolute_accuracy",
+  "basis": {
+    "requirement": "Thermal specification §2, heat sink on x = 0 m",
+    "model_evidence": "Prescribed-temperature nodes have x = 0 m in global coordinates",
+    "independent_check": "Uniform heating expects peak temperature at the opposite insulated face",
+    "shared_inputs": ["geometry_step", "material_table"],
+    "evidence_ref": "solve.out"
+  },
+  "qoi": {
+    "name": "peak_temperature",
+    "location": "x = 0.100 m, y = 0.000 m, z = 0.000 m",
+    "value": null,
+    "units": "K",
+    "error_bound": null,
+    "tolerance": null
+  },
+  "gates_passed": [],
+  "gates_open": ["units", "connectivity", "heat_balance", "mesh_independence_GCI"],
+  "independent_review": "not_performed",
+  "limitations": ["template — populate after running checks"]
+}
