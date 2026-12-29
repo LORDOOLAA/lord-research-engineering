@@ -1,10 +1,10 @@
 # lord-research-engineering
 
-Twelve agent skills for a mechanical, electrical, civil, chemical or systems engineering project, on top of the 128-skill research pipeline: simulation governance, mesh and convergence studies, CAD, the HPC the job actually runs on, and the MATLAB around it.
+Twelve agent skills for a mechanical, electrical, civil, chemical or systems engineering project, on top of the shared research pipeline: simulation governance, mesh and convergence studies, CAD, the HPC the job actually runs on, and the MATLAB around it.
 
 It is for work whose output is a designed or analysed system: a simulation study, a control design, a materials or structural analysis, a test-rig campaign, an engineering thesis. In this field a result is only as good as its verification, so the field layer is weighted towards solution verification, benchmark comparison and provenance rather than towards more solvers.
 
-The twelve field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`; five of them are MIT and seven Apache-2.0. The 128 lifecycle skills are the shared pipeline at core commit `5d2103f` (5d2103f352596a5cafe91886802c20c6b7b75a2b).
+The twelve field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`; five of them are MIT and seven Apache-2.0. The lifecycle skills are the shared pipeline at core commit `5d2103f` (5d2103f352596a5cafe91886802c20c6b7b75a2b).
 
 ## Start
 
