@@ -4,7 +4,7 @@ Everything in `skills/` is either third-party open-source work copied in unchang
 
 Pinned 2026-12-28. Machine-readable version: `upstream.lock`.
 
-**147 vendored skills from 38 repositories, plus 24 skills written here.** 12 of the vendored skills are the field layer added for this area, from `HeshamFS/materials-simulation-skills` at `cf0d9ef391bb`; `K-Dense-AI/scientific-agent-skills` at `e4e38c16181e`; `Wangrunze166/comsol-agent-workflow` at `d245cb5f240a`; `test1card/femis-skill` at `4cb901f9e9eb`; `whetstone-dev/network-engineering` at `d3edbf4eec36`. The review panel additionally runs 3 vendored engines from `OIerYangJZ/Science-Skill`, listed with the shared material at the end of the table.
+**151 vendored skills from 38 repositories, plus 24 skills written here.** 12 of the vendored skills are the field layer added for this area, from `HeshamFS/materials-simulation-skills` at `cf0d9ef391bb`; `K-Dense-AI/scientific-agent-skills` at `e4e38c16181e`; `Wangrunze166/comsol-agent-workflow` at `d245cb5f240a`; `test1card/femis-skill` at `4cb901f9e9eb`; `whetstone-dev/network-engineering` at `d3edbf4eec36`. The review panel additionally runs 3 vendored engines from `OIerYangJZ/Science-Skill`, listed with the shared material at the end of the table.
 
 ## Vendored skills and shared material
 | Path | Repository | Path in that repo | Commit | Licence | Checked |
@@ -175,6 +175,10 @@ These are original to this repository. Each says so at the top of its `SKILL.md`
 | `skills/review-panel/07-citation-reviewer` | Review panel seat |
 | `skills/review-panel/08-writing-reviewer` | Review panel seat |
 | `skills/review-panel/09-decision` | Review panel seat |
+| `skills/audit-reproducibility` | `pedrohcgs/claude-code-my-workflow` | `.claude/skills/audit-reproducibility` | `fe7077463c06` | MIT | 2026-12-29 |
+| `skills/review-paper` | `pedrohcgs/claude-code-my-workflow` | `.claude/skills/review-paper` | `fe7077463c06` | MIT | 2026-12-29 |
+| `skills/capture-environment` | `pedrohcgs/claude-code-my-workflow` | `.claude/skills/capture-environment` | `fe7077463c06` | MIT | 2026-12-29 |
+| `skills/numerical-reliability-gate` | `fkguo/nullius` | `skills/numerical-reliability-gate` | `3188486f1eaf` | MIT | 2026-12-29 |
 
 ## What the licences require
 
@@ -273,3 +277,13 @@ Field-agnostic, and already covered by a lifecycle skill:
 - `Marazii/research-co-pilot` at `f824e6c1a7d243c5b6efa0765f302fc68a7e5ae8` (MIT, 5 path(s))
 - `adhiprib/citation-validator-prib` at `27215cfd68c2aee4642d33dc0182df7783c508a2` (MIT, 1 path(s))
 - `OIerYangJZ/Science-Skill` at `2c18a80efc42adfaa77341da6735c379950b2c2e` (MIT, 8 path(s))
+
+## Files vendored outside `skills/`
+
+Files a skill tells the operator to read, carried verbatim because the skill is not usable without them.
+
+| File here | Upstream | Path upstream | Commit | Licence | Vendored |
+|---|---|---|---|---|---|
+| `GROUNDED_EXPLANATIONS.md` | `HeshamFS/materials-simulation-skills` | `skills/GROUNDED_EXPLANATIONS.md` | `cf0d9ef391bb` | Apache-2.0 (`licenses/materials-simulation-skills.txt`) | 2026-12-29 |
+
+`GROUNDED_EXPLANATIONS.md` sits at the root because the skill that links it was one directory deeper upstream and its link climbs above the root.

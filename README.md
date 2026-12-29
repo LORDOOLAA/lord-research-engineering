@@ -4,7 +4,7 @@ Twelve agent skills for a mechanical, electrical, civil, chemical or systems eng
 
 It is for work whose output is a designed or analysed system: a simulation study, a control design, a materials or structural analysis, a test-rig campaign, an engineering thesis. In this field a result is only as good as its verification, so the field layer is weighted towards solution verification, benchmark comparison and provenance rather than towards more solvers.
 
-The twelve field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`; five of them are MIT and seven Apache-2.0. The lifecycle skills are the shared pipeline at core commit `15403be` (15403beb72fd8040e8bab6fa35b6fd0b1e7aa45b).
+The twelve field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`; five of them are MIT and seven Apache-2.0. The lifecycle skills are the shared pipeline at core commit `b6f4a14` (b6f4a143e0de88b9ad416dccabf69935065f77d3).
 
 ## Start
 
