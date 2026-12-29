@@ -1,10 +1,10 @@
 # lord-research-engineering
 
-The full research lifecycle plus the skills a mechanical, electrical, civil, chemical or systems engineering project runs on: simulation governance, CAD, control and reliability.
+Twelve agent skills for a mechanical, electrical, civil, chemical or systems engineering project, on top of the 128-skill research pipeline: simulation governance, mesh and convergence studies, CAD, the HPC the job actually runs on, and the MATLAB around it.
 
-For A project whose output is a designed or analysed system: a simulation study, a control design, a materials or structural analysis, a test-rig campaign, an engineering thesis.
+It is for work whose output is a designed or analysed system: a simulation study, a control design, a materials or structural analysis, a test-rig campaign, an engineering thesis. In this field a result is only as good as its verification, so the field layer is weighted towards solution verification, benchmark comparison and provenance rather than towards more solvers.
 
-This repository is self-contained: 12 field skills plus 128 lifecycle skills, all in `skills/`. It carries the shared pipeline at core commit `5d2103f` (5d2103f352596a5cafe91886802c20c6b7b75a2b).
+The twelve field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`; five of them are MIT and seven Apache-2.0. The 128 lifecycle skills are the shared pipeline at core commit `5d2103f` (5d2103f352596a5cafe91886802c20c6b7b75a2b).
 
 ## Start
 
@@ -21,40 +21,44 @@ Then follow the route it prints. If you already have a research question, ideati
 ## What this area covers
 
 - Simulation governance: `femis` for finite-element and CAE claims across Ansys, Abaqus, Nastran, OpenFOAM and COMSOL, `comsol-multiphysics` for reviewable COMSOL workflows.
-- Numerical credibility: `mesh-generation`, `convergence-study`, `simulation-validator`, `benchmark-and-mms-planner` from a materials-simulation skill set.
-- Compute: `slurm-job-script-generator`, `hpc-runtime-doctor` for the cluster a simulation actually runs on.
-- Hardware and CAD: `lab-hardware-cad`, `fictiv` for a part that has to be manufacturable.
+- Numerical credibility: `mesh-generation`, `convergence-study`, `simulation-validator` and `benchmark-and-mms-planner` from a materials-simulation skill set.
+- Compute: `slurm-job-script-generator` and `hpc-runtime-doctor` for the cluster a simulation actually runs on.
+- Hardware and CAD: `lab-hardware-cad` for parametric laboratory hardware, `fictiv` for a part that has to be manufacturable.
 - Analysis tooling: `matlab`, plus the core's `design-of-experiments`.
+- Networks: `network-engineering` for addressing plans, configuration review and topology diagrams.
 
 ## Field skills in this repository (12)
 
 | Skill | What it does |
 |---|---|
-| `benchmark-and-mms-planner` | Plan verification and validation campaigns for simulation codes using manufactured solutions, canonical benchmark problems, grid/time refinement,... |
-| `comsol-multiphysics` | Prepare, review, run, and validate a COMSOL multiphysics simulation workflow from traceable engineering inputs, with human approval before solving.... |
-| `convergence-study` | Perform spatial and temporal convergence analysis for solution verification — compute observed convergence orders from grid or timestep refinement... |
-| `femis` | Practical finite element analysis (FEA / FEM) and CAE playbook for engineers and AI coding agents: material/BC alignment, defeaturing, solver field... |
-| `fictiv` | Operates Fictiv (app.fictiv.com), the on-demand manufacturing platform, end to end in the user's browser. Covers uploading CAD parts, configuring... |
-| `hpc-runtime-doctor` | Diagnose HPC runtime and scheduler problems for materials simulations, including MPI/OpenMP/GPU layout, modules, CUDA/Kokkos hints, scratch paths,... |
-| `lab-hardware-cad` | Designs custom laboratory hardware as parametric build123d models and exports fabrication artifacts as STEP, STL, and DXF files - microfluidic chips... |
-| `matlab` | Builds, reviews, migrates, and plans MATLAB or GNU Octave numerical workflows. Use for arrays, tabular/time data, tests, projects, graphics, MAT... |
-| `mesh-generation` | Plan and evaluate mesh generation for numerical simulations — estimate grid resolution from physics scales (interface width, boundary layers,... |
-| `network-engineering` | Use for computer network design, troubleshooting, configuration review, addressing plans, labs and topology diagrams, especially Cisco Packet Tracer,... |
-| `simulation-validator` | Validate simulations across three stages — run pre-flight checks on configuration files (parameter ranges, required fields, disk space), monitor... |
-| `slurm-job-script-generator` | Generate correct, copy-pasteable SLURM sbatch job scripts and sanity-check HPC resource requests — configure nodes, MPI tasks, OpenMP threads, memory... |
+| `benchmark-and-mms-planner` | Plan verification and validation campaigns for simulation codes using manufactured solutions, canonical benchmark problems, grid/time refinement, uncertainty propagation, and pass/fail acceptance criteria. |
+| `comsol-multiphysics` | Prepare, review, run, and validate a COMSOL multiphysics simulation workflow from traceable engineering inputs, with human approval before solving. |
+| `convergence-study` | Runs a grid or timestep refinement study and reports the observed order of convergence, the Richardson error estimate and the grid convergence index. |
+| `femis` | A finite-element and CAE playbook that keeps a simulation claim tied to its material data, boundary conditions, mesh convergence and verification evidence, across Ansys, Abaqus, Nastran, OpenFOAM and COMSOL. |
+| `fictiv` | Operates Fictiv (app.fictiv.com), the on-demand manufacturing platform, end to end in the user's browser. |
+| `hpc-runtime-doctor` | Diagnoses why an HPC job failed or crawled: MPI and OpenMP layout, module and CUDA conflicts, scratch and walltime limits, job arrays and restarts. |
+| `lab-hardware-cad` | Designs laboratory hardware as parametric build123d models and exports STEP, STL and DXF files ready to fabricate. |
+| `matlab` | Builds, reviews, migrates, and plans MATLAB or GNU Octave numerical workflows. |
+| `mesh-generation` | Plans and evaluates a mesh for a numerical simulation, setting resolution from the physics scales and checking aspect ratio, skewness and quality thresholds. |
+| `network-engineering` | Use for computer network design, troubleshooting, configuration review, addressing plans, labs and topology diagrams, especially Cisco Packet Tracer, IOS/IOS XE and ASA. |
+| `simulation-validator` | Validates a simulation in three stages: a pre-flight check of the configuration, runtime monitoring for residual growth or divergence, and post-flight checks on the results. |
+| `slurm-job-script-generator` | Writes a correct SLURM batch script for a job, sizing nodes, MPI tasks, threads, memory, GPUs and walltime, and sanity-checks the resource request. |
 
 ## What this repository does not cover
 
-- No structural codes or standards compliance checking (Eurocode, ASME, IEC).
-- No control-system design or tuning skill, and no discrete-event simulation skill.
-- No reliability or fatigue-life analysis, and no test-rig instrumentation guide.
+- No structural codes or certification workflow (Eurocode, ASME, ISO 9001 audit trails).
+- No CFD-specific skill beyond the OpenFOAM mention inside `femis`; no turbulence-model guidance.
+- No electrical or RF design tooling (SPICE, ADS, Altium).
+- No systems-engineering or requirements-management tooling (DOORS, SysML).
 
 ## How this pipeline changes for this field
 
-Engineering changes the pipeline at the design and run stages. Verification and validation is a stage of its own: a mesh-independence study and a manufactured-solution check are what an experiment-audit is to an ML paper, and `femis` enforces the sign-off that a simulation claim needs before it reaches a report. The design stage fixes the idealisation (what is modelled and what is deliberately left out) rather than a metric, and the run stage is dominated by solver settings, convergence and compute budget, so `slurm-job-script-generator` and `hpc-runtime-doctor` matter more than experiment tracking. The field layer is thin: ten skills cover CAE governance, numerical credibility and CAD, but standards compliance, control design and reliability are not represented.
+Engineering changes the pipeline at the design and run stages. The artefact under test is a model, so the design stage has to fix the verification plan before the first run: which benchmark, which manufactured solution, what mesh refinement, what tolerance counts as agreement. `benchmark-and-mms-planner`, `convergence-study` and `simulation-validator` are the checkers that matter, and `simulation-validator`'s pre-flight pass on configuration files catches the class of mistake that otherwise surfaces as a plausible but wrong contour plot a week later. Figures and tables both carry the claim, so `figure-check` and `number-audit` are load-bearing rather than cosmetic.
 
-## Licence
+The field layer is moderate: twelve skills, seven of them Apache-2.0 and five MIT, covering finite-element work, meshing, convergence, HPC and CAD. Structural codes, CFD turbulence modelling and electrical design are not represented.
 
-MIT for the pipeline and for everything written for this repository (`LICENSE`, Copyright 2026 Adel Abbas). The vendored skills keep their own licences: 7 Apache-2.0, 5 MIT for the 12 field skills, and MIT or Apache-2.0 for the lifecycle skills, each recorded in `CREDITS.md` and `upstream.lock`, with `ORIGIN.md` and `LICENSE-UPSTREAM` in every vendored folder. Nothing vendored has been modified.
+## Licence and credits
+
+MIT for the 21 skills written for the pipeline and for everything written for this repository (`LICENSE`, Copyright 2026 Adel Abbas). The vendored skills keep their own licences: five MIT and seven Apache-2.0 for the field skills here, and MIT or Apache-2.0 across the lifecycle layer. Each is recorded with its upstream commit in `CREDITS.md` and `upstream.lock`, and every vendored folder carries `ORIGIN.md` and `LICENSE-UPSTREAM`. Nothing vendored has been modified.
 
 Changes to this repository are listed in `CHANGELOG.md`.
