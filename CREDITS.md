@@ -4,7 +4,7 @@ Everything in `skills/` is either third-party open-source work copied in unchang
 
 Pinned 2026-12-28. Machine-readable version: `upstream.lock`.
 
-**147 vendored skills from 38 repositories, plus 21 skills written here.** 12 of the vendored skills are the field layer added for this area, from `HeshamFS/materials-simulation-skills` at `cf0d9ef391bb`; `K-Dense-AI/scientific-agent-skills` at `e4e38c16181e`; `Wangrunze166/comsol-agent-workflow` at `d245cb5f240a`; `test1card/femis-skill` at `4cb901f9e9eb`; `whetstone-dev/network-engineering` at `d3edbf4eec36`. The review panel additionally runs 3 vendored engines from `OIerYangJZ/Science-Skill`, listed with the shared material at the end of the table.
+**147 vendored skills from 38 repositories, plus 24 skills written here.** 12 of the vendored skills are the field layer added for this area, from `HeshamFS/materials-simulation-skills` at `cf0d9ef391bb`; `K-Dense-AI/scientific-agent-skills` at `e4e38c16181e`; `Wangrunze166/comsol-agent-workflow` at `d245cb5f240a`; `test1card/femis-skill` at `4cb901f9e9eb`; `whetstone-dev/network-engineering` at `d3edbf4eec36`. The review panel additionally runs 3 vendored engines from `OIerYangJZ/Science-Skill`, listed with the shared material at the end of the table.
 
 ## Vendored skills and shared material
 | Path | Repository | Path in that repo | Commit | Licence | Checked |
